@@ -43,13 +43,14 @@
 <br>
 <h3 align="center">🏅 Certifications</h3>
 <p align="center">
-  <img src="https://img.shields.io/badge/AWS_Certified-Cloud_Practitioner-232F3E?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS Certified Cloud Practitioner">
-  <img src="https://img.shields.io/badge/AWS_Certified-Solutions_Architect_Associate-232F3E?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS Certified Solutions Architect Associate">
+  <img src="img/aws-practitioner.png" width="150" alt="AWS Certified Cloud Practitioner">
+  &nbsp;&nbsp;&nbsp;
+  <img src="img/aws-architect-associate.png" width="150" alt="AWS Certified Solutions Architect Associate">
 </p>
 <br>
 <br>
 
-  <h2>📚 Currently Learning & Developing</h2>
+<h3 align="center">📚 Currently Learning & Developing</h3>
 ☁️ AWS cloud architecture, infrastructure, and security.
 ⚙️ DevOps practices, CI/CD pipelines, and cloud automation.
 🐳 Containers and orchestration on AWS (ECS).
@@ -58,8 +59,8 @@
 
 <br>
 <br>
-  <h2>📘 My Top Projects</h2>
-  <p align="left">
+  <h3 align="center">📘 My Top Projects</h3>
+  <p align="center">
     <a href="https://github.com/myxenje/orderflow-serverless-aws" style="display: inline-block; margin-right: 10px;">
       <img width="38%" src="https://github-readme-stats.vercel.app/api/pin/?username=myxenje&repo=orderflow-serverless-aws&theme=jolly" alt="orderflow-serverless-aws">
     </a>
