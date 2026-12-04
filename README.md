@@ -48,7 +48,6 @@
   <img src="img/aws-architect-associate.png" width="150" alt="AWS Certified Solutions Architect Associate">
 </p>
 <br>
-<br>
 
 <h3 align="center">📚 Currently Learning & Developing</h3>
 ☁️ AWS cloud architecture, infrastructure, and security.
@@ -61,7 +60,11 @@
 <br>
   <h3 align="center">📘 My Top Projects</h3>
   <p align="center">
-    <a href="https://github.com/myxenje/orderflow-serverless-aws" style="display: inline-block; margin-right: 10px;">
+    </a>
+      <a href="https://github.com/myxenje/bonzi-monitor-aws" style="display: inline-block; margin-right: 10px;">
+      <img width="38%" src="https://github-readme-stats.vercel.app/api/pin/?username=myxenje&repo=bonzi-monitor-aws&theme=jolly" alt="bonzi-monitor-aws">
+    </a>
+    <a href="https://github.com/myxenje/orderflow-serverless-aws" style="display: inline-block">
       <img width="38%" src="https://github-readme-stats.vercel.app/api/pin/?username=myxenje&repo=orderflow-serverless-aws&theme=jolly" alt="orderflow-serverless-aws">
     </a>
     <a href="https://github.com/myxenje/crud-books-aws" style="display: inline-block;">
